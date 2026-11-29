@@ -21,7 +21,7 @@ export default function WelcomeMessage () {
     
     return (
         <>
-            <h1 className="pt-15 font-display italic font-light text-8xl" style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0, "WONK" 1' }}>Good day, {displayName}!</h1>
+            <h1 className="pt-15 font-display font-light text-8xl">Good day, {displayName}!</h1>
             <p className="pt-5 text-xl font-sans text-mute">{random}</p>
         </>
         
